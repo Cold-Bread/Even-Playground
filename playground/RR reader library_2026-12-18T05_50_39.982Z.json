@@ -1,0 +1,260 @@
+{
+  "tables": [
+    {
+      "id": "2EOs4a4neQOUOEi68rpUL",
+      "name": "USERS",
+      "x": -507.7998962402344,
+      "y": -512.8000335693359,
+      "locked": false,
+      "fields": [
+        {
+          "name": "user_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "XXN_28DFtt5QJ0ZMrmiVn"
+        },
+        {
+          "id": "iAc7sCJ4swsjR1teX7Nxg",
+          "name": "book_name",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 180,
+      "inherits": []
+    },
+    {
+      "id": "Ml6sRnYP2489aWNde9bFq",
+      "name": "BOOKS",
+      "x": -192.79998779296864,
+      "y": -471.99998474121094,
+      "locked": false,
+      "fields": [
+        {
+          "id": "5dkA5j5gVNR-gveYp2Ise",
+          "name": "book_name",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "kr_6vNvBJZzId1y8RAZsf",
+          "name": "author",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "g80dsvIugxWCuiaOFOZGg",
+          "name": "c_chap_name",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "9dLj8g3AvuA8RqipZ7_Dd",
+          "name": "c_chap_paginate",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "c-9B7NithCmX7rkf-gDLb",
+          "name": "l_scraped_name",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "2dnkqdCmEVqeZLs9PLE46",
+          "name": "chap_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "tDhsEu8er0vm9I4347_eE",
+          "name": "cover",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "inherits": []
+    },
+    {
+      "id": "yU5OuEQJQCozj7YBrz6Gz",
+      "name": "CHAPTERS",
+      "x": 51.2000732421875,
+      "y": -382.4000549316407,
+      "locked": false,
+      "fields": [
+        {
+          "name": "chap_id",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "iKuq56zVjAL8qP9N6PxSx"
+        },
+        {
+          "id": "59SFlJE3EEwYxCGoazXsB",
+          "name": "body",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "_krtvyciODY0HefUK22OW",
+          "name": "chap_name",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false
+    }
+  ],
+  "relationships": [
+    {
+      "startTableId": "2EOs4a4neQOUOEi68rpUL",
+      "startFieldId": "iAc7sCJ4swsjR1teX7Nxg",
+      "endTableId": "Ml6sRnYP2489aWNde9bFq",
+      "endFieldId": "5dkA5j5gVNR-gveYp2Ise",
+      "cardinality": "one_to_one",
+      "fields": [
+        {
+          "startFieldId": "iAc7sCJ4swsjR1teX7Nxg",
+          "endFieldId": "5dkA5j5gVNR-gveYp2Ise"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_USERS_book_id_BOOKS",
+      "color": "#808080",
+      "id": "Xy48lXXjgcGBfHCpdsYZJ"
+    },
+    {
+      "startTableId": "Ml6sRnYP2489aWNde9bFq",
+      "startFieldId": "2dnkqdCmEVqeZLs9PLE46",
+      "endTableId": "yU5OuEQJQCozj7YBrz6Gz",
+      "endFieldId": "iKuq56zVjAL8qP9N6PxSx",
+      "cardinality": "one_to_many",
+      "fields": [
+        {
+          "startFieldId": "2dnkqdCmEVqeZLs9PLE46",
+          "endFieldId": "iKuq56zVjAL8qP9N6PxSx"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_BOOK_chap_id_CHAPTER",
+      "color": "#808080",
+      "id": "SqXxUKreJwDPwn_XdmMj1"
+    }
+  ],
+  "notes": [],
+  "subjectAreas": [],
+  "views": [],
+  "database": "postgresql",
+  "types": [],
+  "enums": [],
+  "title": "RR reader library"
+}
